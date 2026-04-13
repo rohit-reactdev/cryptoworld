@@ -21,7 +21,7 @@ function Footer() {
           />
           <h2 className="text-lg font-bold text-white tracking-tight">Rohit Yadav</h2>
           <p className="text-xs text-white/30">
-            React Developer · Mindspring @ Bootcamp Consultancy
+            React Developer @ Bootcamp Consultancy
           </p>
         </div>
 
