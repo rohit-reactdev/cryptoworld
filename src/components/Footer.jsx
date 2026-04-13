@@ -54,9 +54,7 @@ function Footer() {
               <p className="text-xs tracking-[0.3em] text-indigo-400 uppercase mb-1">About the Developer</p>
               <p className="text-sm text-white/55 leading-relaxed font-sans">
                 I'm a <span className="text-white/80 font-medium">React Frontend Developer</span> with 3+ years of experience
-                building interactive, responsive, and scalable web apps. Currently contributing to
-                 a child-focused EdTech platform at Bootcamp Consultancy —
-                delivering engaging UI experiences for learners.
+                building interactive, responsive, and scalable web apps. 
               </p>
             </div>
             <p className="text-sm text-white/55 leading-relaxed font-sans">
